@@ -1,0 +1,23 @@
+server
+
+├── main.py
+
+├── database.py
+
+├── models.py
+
+├── requirements.txt
+
+├── Dockerfile
+
+├── render.yaml
+
+└── api
+
+    ├── __init__.py
+
+    ├── admin.py
+
+    ├── devices.py
+
+    └── sync.py
